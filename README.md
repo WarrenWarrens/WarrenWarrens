@@ -5,9 +5,15 @@
 
 #### Rust 
 
+[**VirtualWorkbench**](https://github.com/WarrenWarrens/VirtualWorkbench) - Rust multi threaded web server. Reading, measuring, graphing & writing to an Arduino R4 over Wi-Fi.
+
+[**ToDo**](https://github.com/WarrenWarrens/ToDo_App) - Simple fully Rust powered to-do app for Arch Linux.
+
 #### Godot
 
-#### Web
+[**VirtualWorkbench**](https://github.com/WarrenWarrens/VirtualWorkbench) - Rust multi threaded web server. Reading, measuring, graphing & writing to an Arduino R4 over Wi-Fi
+
+
 
 
 
