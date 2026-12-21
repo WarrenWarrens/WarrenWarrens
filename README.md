@@ -17,7 +17,7 @@
 
 #### Side Projects
 
-- [**CC**](https://github.com/WarrenWarrens/CC) - 2D arcade beat 'em up prototype written with **Godot 4**. Heavily inspired by  *"Castle Crashers"*  &  *"Scott Pilgrim Vs The World"* .
+- [**CC**](https://github.com/WarrenWarrens/CC) - 2D arcade beat'em up prototype written with **Godot 4**. Heavily inspired by  *"Castle Crashers"*  &  *"Scott Pilgrim Vs The World"* .
 
 - [**Goom**](https://github.com/WarrenWarrens/Goom2) - 2.5D FPS prototype written with **Godot 4**. Featuring all major game play features of  *"Doom"*  (1993).
 
